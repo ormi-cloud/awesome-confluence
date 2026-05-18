@@ -30,7 +30,7 @@
 
 - [Task reminder for Confluence (free)](https://marketplace.atlassian.com/apps/1214272/task-reminder-for-confluence?hosting=datacenter&tab=overview)
 - [Tag cloud for Confluence (free)](https://marketplace.atlassian.com/apps/582508/tagcloud-for-confluence?hosting=server&tab=overview)
-- 
+- [Sync-o (free 14-day trial, then $)](https://marketplace.atlassian.com/apps/1437246984/sync-o)
 
 ## Development
 
